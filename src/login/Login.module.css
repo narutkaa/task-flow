@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+.left_side {
+    flex: 1;
+    background-color: burlywood;
+    transition: all 0.3s;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold
+}
+
+.right_side {
+    flex: 1;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login {
+    margin: 70px;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: white;
+    width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+    .left_side {
+        display: none;
+    }
+}
+
+.auth {
+    padding-bottom: 30px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+.login_btn {
+    border-radius: 6px;
+    background-color: burlywood;
+    color: white;
+    padding: 10px 32px;
+    font-size: 16px;
+    display: inline-block;
+    width: 100%;
+}
